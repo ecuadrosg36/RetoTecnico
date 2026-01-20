@@ -1,0 +1,17 @@
+{"event_id": "e1", "session_id": "s1", "user_id": "u1", "event_type": "app_open", "event_timestamp": "2026-01-18T15:00:00Z", "event_details": {"screen": "home"}}
+{"event_id": "e2", "session_id": "s1", "user_id": "u1", "event_type": "view_product", "event_timestamp": "2026-01-18T15:02:00Z", "event_details": {"product_id": "p100"}}
+{"event_id": "e3", "session_id": "s1", "user_id": "u1", "event_type": "add_to_cart", "event_timestamp": "2026-01-18T15:05:00Z", "event_details": {"product_id": "p100", "quantity": 1}}
+{"event_id": "e4", "session_id": "s1", "user_id": "u1", "event_type": "checkout", "event_timestamp": "2026-01-18T15:20:00Z", "event_details": {"method": "card"}}
+{"event_id": "e5", "session_id": "s2", "user_id": "u1", "event_type": "app_open", "event_timestamp": "2026-01-18T16:00:00Z", "event_details": {"screen": "home"}}
+{"event_id": "e6", "session_id": "s2", "user_id": "u1", "event_type": "view_product", "event_timestamp": "2026-01-18T16:02:00Z", "event_details": {"product_id": "p200"}}
+{"event_id": "e7", "session_id": "s2", "user_id": "u1", "event_type": "search", "event_timestamp": "2026-01-18T16:05:00Z", "event_details": {"query": "zapatos"}}
+{"event_id": "e8", "session_id": "s3", "user_id": "u2", "event_type": "app_open", "event_timestamp": "2026-01-18T17:00:00Z", "event_details": {"screen": "home"}}
+{"event_id": "e9", "session_id": "s3", "user_id": "u2", "event_type": "checkout", "event_timestamp": "2026-01-18T17:10:00Z", "event_details": {"method": "wallet"}}
+{"event_id": "e10", "session_id": "s3", "user_id": "u2", "event_type": "view_product", "event_timestamp": "2026-01-18T17:05:00Z", "event_details": {"product_id": "p300"}}
+{"event_id": "e11", "session_id": "s4", "user_id": "u3", "event_type": "app_open", "event_timestamp": "2026-01-18T18:20:00Z", "event_details": {"screen": "promotions"}}
+{"event_id": "e12", "session_id": "s4", "user_id": "u3", "event_type": "view_product", "event_timestamp": "2026-01-18T18:25:00Z", "event_details": {"product_id": "p400"}}
+{"event_id": "e13", "session_id": "s5", "user_id": "u4", "event_type": "app_open", "event_timestamp": "2026-01-18T20:00:00Z", "event_details": {"screen": "home"}}
+{"event_id": "e14", "session_id": "s5", "user_id": "u4", "event_type": "search", "event_timestamp": "2026-01-18T20:02:00Z", "event_details": {"query": "electronica"}}
+{"event_id": "e15", "session_id": "s5", "user_id": "u4", "event_type": "view_product", "event_timestamp": "2026-01-18T20:05:00Z", "event_details": {"product_id": "p500"}}
+{"event_id": "e16", "session_id": "s5", "user_id": "u4", "event_type": "add_to_cart", "event_timestamp": "2026-01-18T20:10:00Z", "event_details": {"product_id": "p500", "quantity": 2}}
+{"event_id": "e17", "session_id": "s5", "user_id": "u4", "event_type": "checkout", "event_timestamp": "2026-01-18T20:20:00Z", "event_details": {"method": "card"}}

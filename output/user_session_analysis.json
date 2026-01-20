@@ -1,0 +1,32 @@
+
+  {
+    "transaction_id":"t1",
+    "session_id":"s100",
+    "user_id":"u1",
+    "amount":50.0,
+    "currency":"USD",
+    "transaction_timestamp":"2023-10-27 10:10:00+00:00",
+    "events":[
+      {
+        "event_id":"e1",
+        "type":"view",
+        "timestamp":"2023-10-27T10:00:00+00:00",
+        "details":{
+          "page":"home"
+        }
+      },
+      {
+        "event_id":"e2",
+        "type":"click",
+        "timestamp":"2023-10-27T10:05:00+00:00",
+        "details":{
+          "button":"add_to_cart"
+        }
+      }
+    ],
+    "session_start_time":"2023-10-27 10:00:00+00:00",
+    "signup_date":"2023-01-01",
+    "device_type":"Android",
+    "country":"Peru"
+  }
+

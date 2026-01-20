@@ -1,0 +1,4 @@
+transaction_id,session_id,user_id,amount,currency,transaction_timestamp
+t1,s1,u1,49.9,PEN,2026-01-18T15:30:00Z
+t2,s3,u2,10.0,USD,2026-01-18T19:10:00Z
+t3,s5,u4,75.5,ARS,2026-01-18T22:45:00Z

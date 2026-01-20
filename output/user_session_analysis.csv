@@ -1,0 +1,4 @@
+transaction_id,session_id,user_id,amount,currency,transaction_timestamp,session_start,session_end,event_count,unique_event_types,event_types,signup_date,device_type,country
+t1,s1,u1,49.9,PEN,2026-01-18 15:30:00+00:00,2026-01-18 15:00:00+00:00,2026-01-18 15:20:00+00:00,4,4,"['app_open', 'view_product', 'add_to_cart', 'checkout']",2025-01-10,android,PE
+t2,s3,u2,10.0,USD,2026-01-18 19:10:00+00:00,2026-01-18 17:00:00+00:00,2026-01-18 17:10:00+00:00,3,3,"['app_open', 'view_product', 'checkout']",2025-02-05,ios,CO
+t3,s5,u4,75.5,ARS,2026-01-18 22:45:00+00:00,2026-01-18 20:00:00+00:00,2026-01-18 20:20:00+00:00,5,5,"['app_open', 'search', 'view_product', 'add_to_cart', 'checkout']",2025-04-20,android,AR

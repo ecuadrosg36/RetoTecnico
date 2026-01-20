@@ -1,0 +1,4 @@
+user_id,signup_date,device_type,country
+u1,2023-01-01,Android,Peru
+u2,2023-05-15,iOS,Mexico
+u3,2023-09-10,Web,Spain

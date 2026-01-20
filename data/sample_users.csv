@@ -1,0 +1,5 @@
+user_id,signup_date,device_type,country
+u1,2025-01-10,android,PE
+u2,2025-02-05,ios,CO
+u3,2025-03-12,web,MX
+u4,2025-04-20,android,AR
